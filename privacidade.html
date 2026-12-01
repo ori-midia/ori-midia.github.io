@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORI IA · Privacidade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: documento formal, curto, para quem autoriza o app ORI IA
+   IDEA a página de política de uma empresa séria: título, data, seções numeradas pelo assunto
+   PICTURE um resumo em quatro linhas no topo, o que o app faz e o que nunca faz
+   COLOUR branco, tinta quase preta, verde-água da marca ORI como único acento
+   TYPE Inter 800 no título + Inter no texto
+   LAYOUT coluna única de leitura com até 760px, resumo em grade de 2 colunas que vira 1 no celular */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1214);--ink:light-dark(#14171a,#e9edf0);--mut:light-dark(#5a636b,#9aa4ad);--line:light-dark(#e4e7ea,#262c31);--soft:light-dark(#f4f7f6,#171c1f);--acc:light-dark(#0f9e7b,#3fd1a8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding-block:clamp(32px,6vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:-.01em}
+.mark{width:26px;height:26px;border-radius:50%;border:6px solid var(--ink);position:relative}
+.mark::after{content:"";position:absolute;left:-6px;right:-6px;bottom:-14px;height:5px;background:var(--acc);border-radius:2px}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.1;letter-spacing:-.02em;margin:34px 0 8px;font-weight:800}
+.date{color:var(--mut);font-size:15px;margin:0}
+.sum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:28px 0 8px}
+.sum div{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:15px}
+.sum b{display:block;font-size:14px;color:var(--acc);margin-bottom:2px}
+h2{font-size:20px;letter-spacing:-.01em;margin:36px 0 8px;font-weight:700}
+p,li{max-width:68ch}
+ul{padding-left:20px}
+li{margin:4px 0}
+a{color:var(--acc)}
+.foot{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+@media(max-width:600px){.sum{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<main class="wrap">
+  <div class="brand"><span class="mark" aria-hidden="true"></span>ORI Mídia</div>
+  <h1>Política de privacidade do ORI IA</h1>
+  <p class="date">Última atualização: 1º de dezembro de 2026</p>
+
+  <div class="sum">
+    <div><b>O que é</b>Uma ferramenta interna da ORI Mídia para relatórios e gestão de campanhas de mídia paga.</div>
+    <div><b>O que acessa</b>Dados de contas de anúncio e de análise que o próprio usuário autoriza.</div>
+    <div><b>Como usa</b>Somente para relatórios, análises e preparo de campanhas dos clientes atendidos pela ORI.</div>
+    <div><b>O que nunca faz</b>Não vende, não aluga e não compartilha dados com terceiros para publicidade.</div>
+  </div>
+
+  <h2>1. Quem somos</h2>
+  <p>O ORI IA é um aplicativo de uso interno da ORI Mídia, agência de mídia paga. Ele é usado apenas pela equipe da ORI Mídia para trabalhar nas contas de anúncio dos clientes que a agência atende. Não é oferecido ao público.</p>
+
+  <h2>2. Quais dados o aplicativo acessa</h2>
+  <p>O aplicativo só acessa dados depois que a pessoa responsável pela conta faz o login e autoriza o acesso. Com essa autorização, ele pode acessar:</p>
+  <ul>
+    <li><b>Google Ads:</b> campanhas, grupos de anúncios, anúncios, palavras-chave, orçamentos e métricas de desempenho.</li>
+    <li><b>Google Analytics 4:</b> relatórios agregados de tráfego e conversões das propriedades autorizadas.</li>
+    <li><b>Google Drive e Planilhas:</b> arquivos e planilhas da própria ORI Mídia usados nos relatórios.</li>
+    <li><b>Meta (Facebook e Instagram):</b> contas de anúncio, campanhas, conjuntos, anúncios e métricas de desempenho.</li>
+  </ul>
+  <p>O aplicativo não coleta senhas e não acessa e-mails pessoais, contatos ou mensagens.</p>
+
+  <h2>3. Como os dados são usados</h2>
+  <ul>
+    <li>Montar relatórios de desempenho das campanhas para a equipe da ORI e para os clientes atendidos.</li>
+    <li>Analisar resultados e sugerir melhorias nas campanhas.</li>
+    <li>Preparar campanhas novas. Toda campanha criada pelo aplicativo fica pausada e só é ativada por um gestor da ORI Mídia.</li>
+  </ul>
+
+  <h2>4. Compartilhamento</h2>
+  <p>A ORI Mídia não vende, não aluga e não transfere esses dados para terceiros. Os relatórios produzidos são entregues apenas ao cliente dono da conta analisada. Os dados não são usados para treinar modelos de inteligência artificial de terceiros nem para fins de publicidade.</p>
+
+  <h2>5. Dados das APIs do Google</h2>
+  <p>O uso e a transferência de informações recebidas das APIs do Google pelo ORI IA seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+
+  <h2>6. Armazenamento e segurança</h2>
+  <p>Os relatórios ficam guardados no Google Drive da ORI Mídia, com acesso restrito à equipe. As credenciais de acesso ficam protegidas nos computadores da equipe e nunca são publicadas em repositórios de código.</p>
+
+  <h2>7. Como cancelar a autorização</h2>
+  <p>A pessoa que autorizou o aplicativo pode cancelar o acesso a qualquer momento:</p>
+  <ul>
+    <li>Google: em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, remover o acesso do "ORI IA".</li>
+    <li>Meta: nas configurações do Facebook, em Aplicativos e sites, remover o "ORI Midia IA".</li>
+  </ul>
+  <p>Também é possível pedir a exclusão dos dados guardados pelo e-mail abaixo.</p>
+
+  <h2>8. Seus direitos (LGPD)</h2>
+  <p>Em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), qualquer pessoa pode pedir informações sobre seus dados, correção ou exclusão pelo contato abaixo.</p>
+
+  <h2>9. Contato</h2>
+  <p>ORI Mídia · <a href="mailto:tools@orimidia.com">tools@orimidia.com</a> (tools@orimidia.com) · <a href="https://orimidia.com">orimidia.com</a></p>
+
+  <p class="foot">Esta política pode ser atualizada. A data no topo da página mostra a versão em vigor.</p>
+</main>
+</body>
+</html>
